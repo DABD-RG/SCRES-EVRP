@@ -94,9 +94,9 @@ except ImportError as e:
 # ============================
 # CONFIGURATION
 # ============================
-GOOGLE_MAPS_API_KEY = ""
-OPENWEATHER_API_KEY = ""
-OCM_API_KEY = ""
+# GOOGLE_MAPS_API_KEY = "AIzaSyBticiMIDk9CWwL320Ui-WXOZiYEIfIxb4"
+# OPENWEATHER_API_KEY = "d2ca913aba357671ad74187e735f75bb"
+# OCM_API_KEY = "bf4b48c0-2f8e-4243-9bcd-057bb4c5b594"
 MAP_FILENAME = ""
 SOURCE_LOCATION = "kottayam, Kerala, India"
 DEST_LOCATION = "Vagamon, Kerala, India"
